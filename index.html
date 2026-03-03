@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Service Temporarily Unavailable</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #e2e8f0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      text-align: center;
+      max-width: 580px;
+    }
+
+    .status-code {
+      font-size: 9rem;
+      font-weight: 800;
+      line-height: 0.85;
+      background: linear-gradient(90deg, #60a5fa, #a5b4fc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 0.2rem;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      margin-bottom: 1.2rem;
+      color: #f1f5f9;
+    }
+
+    .message {
+      font-size: 1.25rem;
+      line-height: 1.6;
+      color: #94a3b8;
+      margin-bottom: 2.5rem;
+    }
+
+    .emoji {
+      font-size: 4.5rem;
+      margin: 1.5rem 0 2rem;
+      display: block;
+    }
+
+    .small {
+      font-size: 1.1rem;
+      color: #64748b;
+      margin-top: 3rem;
+    }
+
+    .pulse {
+      animation: pulse 2.5s infinite ease-in-out;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 0.65; }
+      50%      { opacity: 1; }
+    }
+
+    @media (max-width: 480px) {
+      .status-code { font-size: 6.5rem; }
+      h1 { font-size: 2.2rem; }
+      .message { font-size: 1.1rem; }
+      .emoji { font-size: 3.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="emoji pulse">🔧</div>
+    <div class="emoji pulse">💤😴💤</div>
+    
+    <div class="status-code">Sorry</div>
+    
+    <h1>Service Permanently moved to a new site</h1>
+    
+    <p class="message">
+      Preventive Maintenance Web app is now accessible at https://preventive-maintenance.cloud.<br>
+        Please update your bookmarks.
+    </p>
+
+
+    
+    <div class="btn" style="margin-top: 2rem;">
+  <a href="https://preventive-maintenance.tomsworld.cloud" 
+     style="text-decoration: none; color: #60a5fa; font-weight: 600; border: 2px solid #60a5fa; padding: 0.75rem 1.5rem; border-radius: 9999px; transition: background-color 0.3s, color 0.3s;">
+    Click here to visit the new site
+  </a>
+</div>
+
+
+</body>
+</html>
